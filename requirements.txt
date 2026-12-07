@@ -1,0 +1,12 @@
+# Core: training, API and Streamlit app
+# scikit-learn and xgboost are pinned so the saved model loads the same way everywhere
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib>=1.4
+matplotlib>=3.9
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+streamlit>=1.40
