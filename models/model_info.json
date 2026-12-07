@@ -1,0 +1,42 @@
+{
+  "model": "XGBoost",
+  "metrics": {
+    "accuracy": 0.7757,
+    "precision": 0.5764,
+    "recall": 0.7154,
+    "f1": 0.6385,
+    "roc_auc": 0.8391,
+    "train_seconds": 6.4
+  },
+  "features": [
+    "hotel",
+    "arrival_date_month",
+    "meal",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type",
+    "lead_time",
+    "arrival_date_week_number",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "total_nights",
+    "adults",
+    "children",
+    "babies",
+    "total_guests",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "booking_changes",
+    "days_in_waiting_list",
+    "adr",
+    "total_of_special_requests",
+    "has_agent",
+    "has_company"
+  ],
+  "train_rows": 69308,
+  "test_rows": 17327
+}
